@@ -4,6 +4,7 @@ Desta forma será retornado um array de objetos json com os registros retornados
 <pre>
 <code>
 var sqlite = require('sqlite-sync');
+sqlite.connect('myDatabase.db');
 var rows = sqlite.run("SELECT * FROM myTable");
 conosole.log(rows);
 </code>
@@ -24,6 +25,7 @@ A diferença do método assíncrono é que você deve passar uma função de ret
 <pre>
 <code>
 var sqlite = require('sqlite-sync');
+sqlite.connect('myDatabase.db');
 sqlite.runAsync("SELECT * FROM myTable", function(rows){
     conosole.log(rows);
 });
@@ -33,6 +35,7 @@ Você também pode passar as clausulas where por parâmetro em um array, sendo q
 <pre>
 <code>
 var sqlite = require('sqlite-sync');
+sqlite.connect('myDatabase.db');
 sqlite.runAsync("SELECT * FROM myTable WHERE id = ? AND name = '?' ",[1,'name'] ,function(rows){
     conosole.log(rows);
 });
