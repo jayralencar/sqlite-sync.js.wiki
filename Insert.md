@@ -4,6 +4,7 @@ Este primeira forma é a mais básica de todas, que acontece de forma síncrona 
 <pre>
 <code>
 var sqlite = require('sqlite-sync');
+sqlite.connect('myDatabase.db');
 var id = sqlite.run("INSERT INTO myTable (name) VALUES ('Jayr')");
 </code>
 </pre>
@@ -11,6 +12,7 @@ Você também pode passar os valores a serem inseridos por parâmetro em forma d
 <pre>
 <code>
 var sqlite = require('sqlite-sync');
+sqlite.connect('myDatabase.db');
 var id = sqlite.run("INSERT INTO myTable (name) VALUES (?)",['Jayr']);
 </code>
 </pre>
@@ -20,6 +22,7 @@ Como o título diz a única diferença é a forma assíncrona usando a função 
 <pre>
 <code>
 var sqlite = require('sqlite-sync');
+sqlite.connect('myDatabase.db');
 sqlite.runAsync("INSERT INTO myTable (name) VALUES ('Jayr')", function(id){
    console.log(id);
 });
@@ -29,6 +32,7 @@ Você também pode passar os valores a serem inseridos por parâmetro em forma d
 <pre>
 <code>
 var sqlite = require('sqlite-sync');
+sqlite.connect('myDatabase.db');
 sqlite.runAsync("INSERT INTO myTable (name) VALUES (?)",['Jayr'],function(id){
    console.log(id)
 });
