@@ -1,9 +1,9 @@
 Welcome to the sqlite-sync.js wiki!
 
-Pacote node.js feito para conexão com banco de dados sqlite, e para executar os comandos sql de forma síncrona ou assíncrona, a gosto do desenvolvedor.
+node.js package for database connection with SQLite , and execute SQL commands synchronously or asynchronously.
 
-## Tópicos
-Como executar <a href="https://github.com/JayrAlencar/sqlite-sync.js/wiki/Insert">INSERT</a><br/>
-Como executar <a href="https://github.com/JayrAlencar/sqlite-sync.js/wiki/Select">SELECT</a><br/>
-Como executar <a href="https://github.com/JayrAlencar/sqlite-sync.js/wiki/Update">UPDATE</a><br/>
-Como executar <a href="https://github.com/JayrAlencar/sqlite-sync.js/wiki/Outros-comandos">Outros Comandos</a><br/>
+## Topics
+How to run <a href="https://github.com/JayrAlencar/sqlite-sync.js/wiki/Insert">INSERT</a><br/>
+How to run <a href="https://github.com/JayrAlencar/sqlite-sync.js/wiki/Select">SELECT</a><br/>
+How to run <a href="https://github.com/JayrAlencar/sqlite-sync.js/wiki/Update">UPDATE</a><br/>
+How to run <a href="https://github.com/JayrAlencar/sqlite-sync.js/wiki/Outros-comandos">Other commands</a><br/>
